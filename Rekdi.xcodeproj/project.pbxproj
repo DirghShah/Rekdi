@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B100000100000000000000AA /* RekdiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000100000000000000AA /* RekdiApp.swift */; };
+		B100000200000000000000AA /* SupabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000200000000000000AA /* SupabaseManager.swift */; };
+		B100000300000000000000AA /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000300000000000000AA /* AppState.swift */; };
+		B100000400000000000000AA /* Vendor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000400000000000000AA /* Vendor.swift */; };
+		B100000500000000000000AA /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000500000000000000AA /* UserProfile.swift */; };
+		B100000600000000000000AA /* Review.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000600000000000000AA /* Review.swift */; };
+		B100000700000000000000AA /* RankedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000700000000000000AA /* RankedList.swift */; };
+		B100000800000000000000AA /* SavedVendor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000800000000000000AA /* SavedVendor.swift */; };
+		B100000900000000000000AA /* VendorPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000900000000000000AA /* VendorPhoto.swift */; };
+		B100000A00000000000000AA /* VendorConfirmation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000A00000000000000AA /* VendorConfirmation.swift */; };
+		B100000B00000000000000AA /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000B00000000000000AA /* DesignTokens.swift */; };
+		B100000C00000000000000AA /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000C00000000000000AA /* LocationManager.swift */; };
+		B100000D00000000000000AA /* AuthCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000D00000000000000AA /* AuthCoordinatorView.swift */; };
+		B100000E00000000000000AA /* PhoneEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000E00000000000000AA /* PhoneEntryView.swift */; };
+		B100000F00000000000000AA /* OTPVerificationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000F00000000000000AA /* OTPVerificationView.swift */; };
+		B100001000000000000000AA /* DisplayNameSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001000000000000000AA /* DisplayNameSetupView.swift */; };
+		B100001100000000000000AA /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001100000000000000AA /* MainTabView.swift */; };
+		B100001200000000000000AA /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001200000000000000AA /* DiscoverView.swift */; };
+		B100001300000000000000AA /* VendorMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001300000000000000AA /* VendorMapView.swift */; };
+		B100001400000000000000AA /* VendorListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001400000000000000AA /* VendorListView.swift */; };
+		B100001500000000000000AA /* VendorPreviewCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001500000000000000AA /* VendorPreviewCard.swift */; };
+		B100001600000000000000AA /* FilterBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001600000000000000AA /* FilterBarView.swift */; };
+		B100001700000000000000AA /* VendorProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001700000000000000AA /* VendorProfileView.swift */; };
+		B100001800000000000000AA /* PhotoCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001800000000000000AA /* PhotoCarouselView.swift */; };
+		B100001900000000000000AA /* ReviewsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001900000000000000AA /* ReviewsSection.swift */; };
+		B100001A00000000000000AA /* AddVendorFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001A00000000000000AA /* AddVendorFlowView.swift */; };
+		B100001B00000000000000AA /* AddVendorStep1PinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001B00000000000000AA /* AddVendorStep1PinView.swift */; };
+		B100001C00000000000000AA /* AddVendorStep2PhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001C00000000000000AA /* AddVendorStep2PhotoView.swift */; };
+		B100001D00000000000000AA /* AddVendorStep3TypeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001D00000000000000AA /* AddVendorStep3TypeView.swift */; };
+		B100001E00000000000000AA /* AddVendorStep4DetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001E00000000000000AA /* AddVendorStep4DetailsView.swift */; };
+		B100001F00000000000000AA /* DuplicateCheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001F00000000000000AA /* DuplicateCheckView.swift */; };
+		B100002000000000000000AA /* QuickReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002000000000000000AA /* QuickReviewSheet.swift */; };
+		B100002100000000000000AA /* RankingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002100000000000000AA /* RankingsView.swift */; };
+		B100002200000000000000AA /* RankedListDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002200000000000000AA /* RankedListDetailView.swift */; };
+		B100002300000000000000AA /* BinaryComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002300000000000000AA /* BinaryComparisonView.swift */; };
+		B100002400000000000000AA /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002400000000000000AA /* ProfileView.swift */; };
+		B100002500000000000000AA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A100002500000000000000AA /* Assets.xcassets */; };
+		B100010000000000000000AA /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = D100000200000000000000AA /* Supabase */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A100000100000000000000AA /* RekdiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RekdiApp.swift; sourceTree = "<group>"; };
+		A100000200000000000000AA /* SupabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseManager.swift; sourceTree = "<group>"; };
+		A100000300000000000000AA /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A100000400000000000000AA /* Vendor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vendor.swift; sourceTree = "<group>"; };
+		A100000500000000000000AA /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		A100000600000000000000AA /* Review.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Review.swift; sourceTree = "<group>"; };
+		A100000700000000000000AA /* RankedList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankedList.swift; sourceTree = "<group>"; };
+		A100000800000000000000AA /* SavedVendor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedVendor.swift; sourceTree = "<group>"; };
+		A100000900000000000000AA /* VendorPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorPhoto.swift; sourceTree = "<group>"; };
+		A100000A00000000000000AA /* VendorConfirmation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorConfirmation.swift; sourceTree = "<group>"; };
+		A100000B00000000000000AA /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		A100000C00000000000000AA /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		A100000D00000000000000AA /* AuthCoordinatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthCoordinatorView.swift; sourceTree = "<group>"; };
+		A100000E00000000000000AA /* PhoneEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneEntryView.swift; sourceTree = "<group>"; };
+		A100000F00000000000000AA /* OTPVerificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPVerificationView.swift; sourceTree = "<group>"; };
+		A100001000000000000000AA /* DisplayNameSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayNameSetupView.swift; sourceTree = "<group>"; };
+		A100001100000000000000AA /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		A100001200000000000000AA /* DiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
+		A100001300000000000000AA /* VendorMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorMapView.swift; sourceTree = "<group>"; };
+		A100001400000000000000AA /* VendorListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorListView.swift; sourceTree = "<group>"; };
+		A100001500000000000000AA /* VendorPreviewCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorPreviewCard.swift; sourceTree = "<group>"; };
+		A100001600000000000000AA /* FilterBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterBarView.swift; sourceTree = "<group>"; };
+		A100001700000000000000AA /* VendorProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorProfileView.swift; sourceTree = "<group>"; };
+		A100001800000000000000AA /* PhotoCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCarouselView.swift; sourceTree = "<group>"; };
+		A100001900000000000000AA /* ReviewsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewsSection.swift; sourceTree = "<group>"; };
+		A100001A00000000000000AA /* AddVendorFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVendorFlowView.swift; sourceTree = "<group>"; };
+		A100001B00000000000000AA /* AddVendorStep1PinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVendorStep1PinView.swift; sourceTree = "<group>"; };
+		A100001C00000000000000AA /* AddVendorStep2PhotoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVendorStep2PhotoView.swift; sourceTree = "<group>"; };
+		A100001D00000000000000AA /* AddVendorStep3TypeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVendorStep3TypeView.swift; sourceTree = "<group>"; };
+		A100001E00000000000000AA /* AddVendorStep4DetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVendorStep4DetailsView.swift; sourceTree = "<group>"; };
+		A100001F00000000000000AA /* DuplicateCheckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicateCheckView.swift; sourceTree = "<group>"; };
+		A100002000000000000000AA /* QuickReviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickReviewSheet.swift; sourceTree = "<group>"; };
+		A100002100000000000000AA /* RankingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingsView.swift; sourceTree = "<group>"; };
+		A100002200000000000000AA /* RankedListDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankedListDetailView.swift; sourceTree = "<group>"; };
+		A100002300000000000000AA /* BinaryComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BinaryComparisonView.swift; sourceTree = "<group>"; };
+		A100002400000000000000AA /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A100002500000000000000AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A100002600000000000000AA /* Rekdi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rekdi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C100000300000000000000AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100010000000000000000AA /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C100000000000000000000AA /* mainGroup */ = {
+			isa = PBXGroup;
+			children = (
+				C100000200000000000000AA /* Rekdi */,
+				C100000100000000000000AA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C100000100000000000000AA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A100002600000000000000AA /* Rekdi.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C100000200000000000000AA /* Rekdi */ = {
+			isa = PBXGroup;
+			children = (
+				A100000100000000000000AA /* RekdiApp.swift */,
+				A100002500000000000000AA /* Assets.xcassets */,
+				C100000400000000000000AA /* Managers */,
+				C100000500000000000000AA /* Models */,
+				C100000600000000000000AA /* Utilities */,
+				C100000700000000000000AA /* Views */,
+			);
+			path = Rekdi;
+			sourceTree = "<group>";
+		};
+		C100000400000000000000AA /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				A100000200000000000000AA /* SupabaseManager.swift */,
+				A100000300000000000000AA /* AppState.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		C100000500000000000000AA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A100000400000000000000AA /* Vendor.swift */,
+				A100000500000000000000AA /* UserProfile.swift */,
+				A100000600000000000000AA /* Review.swift */,
+				A100000700000000000000AA /* RankedList.swift */,
+				A100000800000000000000AA /* SavedVendor.swift */,
+				A100000900000000000000AA /* VendorPhoto.swift */,
+				A100000A00000000000000AA /* VendorConfirmation.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C100000600000000000000AA /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A100000B00000000000000AA /* DesignTokens.swift */,
+				A100000C00000000000000AA /* LocationManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		C100000700000000000000AA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C100000800000000000000AA /* Auth */,
+				C100000900000000000000AA /* Main */,
+				C100000A00000000000000AA /* Discover */,
+				C100000B00000000000000AA /* VendorProfile */,
+				C100000C00000000000000AA /* AddVendor */,
+				C100000D00000000000000AA /* Review */,
+				C100000E00000000000000AA /* Rankings */,
+				C100000F00000000000000AA /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C100000800000000000000AA /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				A100000D00000000000000AA /* AuthCoordinatorView.swift */,
+				A100000E00000000000000AA /* PhoneEntryView.swift */,
+				A100000F00000000000000AA /* OTPVerificationView.swift */,
+				A100001000000000000000AA /* DisplayNameSetupView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		C100000900000000000000AA /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				A100001100000000000000AA /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		C100000A00000000000000AA /* Discover */ = {
+			isa = PBXGroup;
+			children = (
+				A100001200000000000000AA /* DiscoverView.swift */,
+				A100001300000000000000AA /* VendorMapView.swift */,
+				A100001400000000000000AA /* VendorListView.swift */,
+				A100001500000000000000AA /* VendorPreviewCard.swift */,
+				A100001600000000000000AA /* FilterBarView.swift */,
+			);
+			path = Discover;
+			sourceTree = "<group>";
+		};
+		C100000B00000000000000AA /* VendorProfile */ = {
+			isa = PBXGroup;
+			children = (
+				A100001700000000000000AA /* VendorProfileView.swift */,
+				A100001800000000000000AA /* PhotoCarouselView.swift */,
+				A100001900000000000000AA /* ReviewsSection.swift */,
+			);
+			path = VendorProfile;
+			sourceTree = "<group>";
+		};
+		C100000C00000000000000AA /* AddVendor */ = {
+			isa = PBXGroup;
+			children = (
+				A100001A00000000000000AA /* AddVendorFlowView.swift */,
+				A100001B00000000000000AA /* AddVendorStep1PinView.swift */,
+				A100001C00000000000000AA /* AddVendorStep2PhotoView.swift */,
+				A100001D00000000000000AA /* AddVendorStep3TypeView.swift */,
+				A100001E00000000000000AA /* AddVendorStep4DetailsView.swift */,
+				A100001F00000000000000AA /* DuplicateCheckView.swift */,
+			);
+			path = AddVendor;
+			sourceTree = "<group>";
+		};
+		C100000D00000000000000AA /* Review */ = {
+			isa = PBXGroup;
+			children = (
+				A100002000000000000000AA /* QuickReviewSheet.swift */,
+			);
+			path = Review;
+			sourceTree = "<group>";
+		};
+		C100000E00000000000000AA /* Rankings */ = {
+			isa = PBXGroup;
+			children = (
+				A100002100000000000000AA /* RankingsView.swift */,
+				A100002200000000000000AA /* RankedListDetailView.swift */,
+				A100002300000000000000AA /* BinaryComparisonView.swift */,
+			);
+			path = Rankings;
+			sourceTree = "<group>";
+		};
+		C100000F00000000000000AA /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				A100002400000000000000AA /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E100000100000000000000AA /* Rekdi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F100000200000000000000AA /* Build configuration list for PBXNativeTarget "Rekdi" */;
+			buildPhases = (
+				C100000100000000000000AA /* Sources */,
+				C100000200000000000000AA /* Resources */,
+				C100000300000000000000AA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rekdi;
+			packageProductDependencies = (
+				D100000200000000000000AA /* Supabase */,
+			);
+			productName = Rekdi;
+			productReference = A100002600000000000000AA /* Rekdi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E100000000000000000000AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E100000100000000000000AA = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F100000100000000000000AA /* Build configuration list for PBXProject "Rekdi" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C100000000000000000000AA;
+			packageReferences = (
+				D100000100000000000000AA /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			productRefGroup = C100000100000000000000AA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E100000100000000000000AA /* Rekdi */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C100000200000000000000AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100002500000000000000AA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C100000100000000000000AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100000100000000000000AA /* RekdiApp.swift in Sources */,
+				B100000200000000000000AA /* SupabaseManager.swift in Sources */,
+				B100000300000000000000AA /* AppState.swift in Sources */,
+				B100000400000000000000AA /* Vendor.swift in Sources */,
+				B100000500000000000000AA /* UserProfile.swift in Sources */,
+				B100000600000000000000AA /* Review.swift in Sources */,
+				B100000700000000000000AA /* RankedList.swift in Sources */,
+				B100000800000000000000AA /* SavedVendor.swift in Sources */,
+				B100000900000000000000AA /* VendorPhoto.swift in Sources */,
+				B100000A00000000000000AA /* VendorConfirmation.swift in Sources */,
+				B100000B00000000000000AA /* DesignTokens.swift in Sources */,
+				B100000C00000000000000AA /* LocationManager.swift in Sources */,
+				B100000D00000000000000AA /* AuthCoordinatorView.swift in Sources */,
+				B100000E00000000000000AA /* PhoneEntryView.swift in Sources */,
+				B100000F00000000000000AA /* OTPVerificationView.swift in Sources */,
+				B100001000000000000000AA /* DisplayNameSetupView.swift in Sources */,
+				B100001100000000000000AA /* MainTabView.swift in Sources */,
+				B100001200000000000000AA /* DiscoverView.swift in Sources */,
+				B100001300000000000000AA /* VendorMapView.swift in Sources */,
+				B100001400000000000000AA /* VendorListView.swift in Sources */,
+				B100001500000000000000AA /* VendorPreviewCard.swift in Sources */,
+				B100001600000000000000AA /* FilterBarView.swift in Sources */,
+				B100001700000000000000AA /* VendorProfileView.swift in Sources */,
+				B100001800000000000000AA /* PhotoCarouselView.swift in Sources */,
+				B100001900000000000000AA /* ReviewsSection.swift in Sources */,
+				B100001A00000000000000AA /* AddVendorFlowView.swift in Sources */,
+				B100001B00000000000000AA /* AddVendorStep1PinView.swift in Sources */,
+				B100001C00000000000000AA /* AddVendorStep2PhotoView.swift in Sources */,
+				B100001D00000000000000AA /* AddVendorStep3TypeView.swift in Sources */,
+				B100001E00000000000000AA /* AddVendorStep4DetailsView.swift in Sources */,
+				B100001F00000000000000AA /* DuplicateCheckView.swift in Sources */,
+				B100002000000000000000AA /* QuickReviewSheet.swift in Sources */,
+				B100002100000000000000AA /* RankingsView.swift in Sources */,
+				B100002200000000000000AA /* RankedListDetailView.swift in Sources */,
+				B100002300000000000000AA /* BinaryComparisonView.swift in Sources */,
+				B100002400000000000000AA /* ProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F100000300000000000000AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F100000400000000000000AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F100000500000000000000AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Rekdi needs camera access to take vendor photos";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Rekdi uses your location to show nearby vendors and calculate distances";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Rekdi needs photo library access to upload vendor photos";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rekdi.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F100000600000000000000AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Rekdi needs camera access to take vendor photos";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Rekdi uses your location to show nearby vendors and calculate distances";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Rekdi needs photo library access to upload vendor photos";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rekdi.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F100000100000000000000AA /* Build configuration list for PBXProject "Rekdi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F100000300000000000000AA /* Debug */,
+				F100000400000000000000AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F100000200000000000000AA /* Build configuration list for PBXNativeTarget "Rekdi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F100000500000000000000AA /* Debug */,
+				F100000600000000000000AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D100000100000000000000AA /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = "2.0.0";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D100000200000000000000AA /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D100000100000000000000AA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = E100000000000000000000AA /* Project object */;
+}

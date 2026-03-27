@@ -263,8 +263,8 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = F100000200000000000000AA /* Build configuration list for PBXNativeTarget "Rekdi" */;
 			buildPhases = (
-				C100000100000000000000AA /* Sources */,
-				C100000200000000000000AA /* Resources */,
+				BF00000100000000000000AA /* Sources */,
+				BF00000200000000000000AA /* Resources */,
 				C100000300000000000000AA /* Frameworks */,
 			);
 			buildRules = (
@@ -316,7 +316,7 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		C100000200000000000000AA /* Resources */ = {
+		BF00000200000000000000AA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -327,7 +327,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		C100000100000000000000AA /* Sources */ = {
+		BF00000100000000000000AA /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
